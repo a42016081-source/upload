@@ -1,0 +1,34 @@
+name: Inspect Zip
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: List zip contents
+        run: |
+          rm -rf work && mkdir work
+          unzip -q SHOPIBOT.zip -d work || unzip -O cp437 -q SHOPIBOT.zip -d work
+          {
+            echo "=== ZIP TREE ==="
+            find work | sed 's|^work|.|'
+            echo
+            echo "=== SIZES ==="
+            find work -type f -printf '%s\t%p\n' | sort -k2
+          } > TREE.txt
+          cat TREE.txt
+
+      - name: Commit tree
+        run: |
+          git config user.name "zip-inspector"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f TREE.txt
+          git commit -m "Add TREE.txt" || echo "no change"
+          git push
