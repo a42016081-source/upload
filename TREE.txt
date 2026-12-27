@@ -1,0 +1,126 @@
+=== ZIP TREE ===
+.
+./SHOPIBOT
+./SHOPIBOT/photo_cache.json
+./SHOPIBOT/__pycache__
+./SHOPIBOT/__pycache__/bot.cpython-313.pyc
+./SHOPIBOT/__pycache__/webshare.cpython-313.pyc
+./SHOPIBOT/sites.txt
+./SHOPIBOT/premium_data.json
+./SHOPIBOT/requirements.txt
+./SHOPIBOT/kd_approved.txt
+./SHOPIBOT/gates
+./SHOPIBOT/gates/__pycache__
+./SHOPIBOT/gates/__pycache__/url_analysis.cpython-312.pyc
+./SHOPIBOT/gates/__pycache__/response_classifier.cpython-313.pyc
+./SHOPIBOT/gates/__pycache__/shopify_auto.cpython-313.pyc
+./SHOPIBOT/gates/__pycache__/authnet_charge.cpython-312.pyc
+./SHOPIBOT/gates/__pycache__/response_classifier.cpython-312.pyc
+./SHOPIBOT/gates/__pycache__/whop_charge.cpython-313.pyc
+./SHOPIBOT/gates/__pycache__/jio_recharge_gate.cpython-312.pyc
+./SHOPIBOT/gates/__pycache__/bluepay_charge.cpython-312.pyc
+./SHOPIBOT/gates/__pycache__/stripe_auth3.cpython-312.pyc
+./SHOPIBOT/gates/__pycache__/__init__.cpython-313.pyc
+./SHOPIBOT/gates/__pycache__/bluepay_charge.cpython-313.pyc
+./SHOPIBOT/gates/__pycache__/stripe_auth1.cpython-313.pyc
+./SHOPIBOT/gates/__pycache__/vbv_check.cpython-313.pyc
+./SHOPIBOT/gates/__pycache__/stripe_auth2.cpython-313.pyc
+./SHOPIBOT/gates/__pycache__/vbv_check.cpython-312.pyc
+./SHOPIBOT/gates/__pycache__/url_analysis.cpython-313.pyc
+./SHOPIBOT/gates/__pycache__/checkout_engine.cpython-313.pyc
+./SHOPIBOT/gates/__pycache__/jio_recharge_gate.cpython-313.pyc
+./SHOPIBOT/gates/__pycache__/checkout_engine.cpython-312.pyc
+./SHOPIBOT/gates/__pycache__/stripe_auth2.cpython-312.pyc
+./SHOPIBOT/gates/__pycache__/__init__.cpython-312.pyc
+./SHOPIBOT/gates/__pycache__/stripe_auth3.cpython-313.pyc
+./SHOPIBOT/gates/__pycache__/stripe_auth1.cpython-312.pyc
+./SHOPIBOT/gates/__pycache__/whop_charge.cpython-312.pyc
+./SHOPIBOT/gates/__pycache__/authnet_charge.cpython-313.pyc
+./SHOPIBOT/gates/checkout_engine.py
+./SHOPIBOT/gates/bluepay_charge.py
+./SHOPIBOT/gates/response_classifier.py
+./SHOPIBOT/gates/stripe_auth3.py
+./SHOPIBOT/gates/__init__.py
+./SHOPIBOT/gates/url_analysis.py
+./SHOPIBOT/gates/authnet_charge.py
+./SHOPIBOT/gates/shopify_auto.py
+./SHOPIBOT/gates/whop_charge.py
+./SHOPIBOT/gates/vbv_check.py
+./SHOPIBOT/gates/stripe_auth1.py
+./SHOPIBOT/gates/stripe_auth2.py
+./SHOPIBOT/gates/jio_recharge_gate.py
+./SHOPIBOT/maintenance_data.json
+./SHOPIBOT/bot.py
+./SHOPIBOT/user_proxies.json
+./SHOPIBOT/bot_users.json
+./SHOPIBOT/site_variants.json
+./SHOPIBOT/keys.json
+./SHOPIBOT/webshare_debug.log
+./SHOPIBOT/helpers.py
+./SHOPIBOT/webshare.py
+./SHOPIBOT/jio_recharge.py
+./SHOPIBOT/shopify_debug.log
+./SHOPIBOT/Whop.txt
+./SHOPIBOT/captcha_keys.json
+./SHOPIBOT/authnet_120.py
+
+=== SIZES ===
+39272	work/SHOPIBOT/Whop.txt
+222770	work/SHOPIBOT/__pycache__/bot.cpython-313.pyc
+64423	work/SHOPIBOT/__pycache__/webshare.cpython-313.pyc
+24209	work/SHOPIBOT/authnet_120.py
+166588	work/SHOPIBOT/bot.py
+4416	work/SHOPIBOT/bot_users.json
+57	work/SHOPIBOT/captcha_keys.json
+458	work/SHOPIBOT/gates/__init__.py
+734	work/SHOPIBOT/gates/__pycache__/__init__.cpython-312.pyc
+692	work/SHOPIBOT/gates/__pycache__/__init__.cpython-313.pyc
+15185	work/SHOPIBOT/gates/__pycache__/authnet_charge.cpython-312.pyc
+15352	work/SHOPIBOT/gates/__pycache__/authnet_charge.cpython-313.pyc
+11013	work/SHOPIBOT/gates/__pycache__/bluepay_charge.cpython-312.pyc
+11090	work/SHOPIBOT/gates/__pycache__/bluepay_charge.cpython-313.pyc
+112023	work/SHOPIBOT/gates/__pycache__/checkout_engine.cpython-312.pyc
+113874	work/SHOPIBOT/gates/__pycache__/checkout_engine.cpython-313.pyc
+20327	work/SHOPIBOT/gates/__pycache__/jio_recharge_gate.cpython-312.pyc
+20326	work/SHOPIBOT/gates/__pycache__/jio_recharge_gate.cpython-313.pyc
+10688	work/SHOPIBOT/gates/__pycache__/response_classifier.cpython-312.pyc
+11116	work/SHOPIBOT/gates/__pycache__/response_classifier.cpython-313.pyc
+361	work/SHOPIBOT/gates/__pycache__/shopify_auto.cpython-313.pyc
+15641	work/SHOPIBOT/gates/__pycache__/stripe_auth1.cpython-312.pyc
+15792	work/SHOPIBOT/gates/__pycache__/stripe_auth1.cpython-313.pyc
+17407	work/SHOPIBOT/gates/__pycache__/stripe_auth2.cpython-312.pyc
+17569	work/SHOPIBOT/gates/__pycache__/stripe_auth2.cpython-313.pyc
+14934	work/SHOPIBOT/gates/__pycache__/stripe_auth3.cpython-312.pyc
+15030	work/SHOPIBOT/gates/__pycache__/stripe_auth3.cpython-313.pyc
+12719	work/SHOPIBOT/gates/__pycache__/url_analysis.cpython-312.pyc
+12834	work/SHOPIBOT/gates/__pycache__/url_analysis.cpython-313.pyc
+11773	work/SHOPIBOT/gates/__pycache__/vbv_check.cpython-312.pyc
+11767	work/SHOPIBOT/gates/__pycache__/vbv_check.cpython-313.pyc
+32164	work/SHOPIBOT/gates/__pycache__/whop_charge.cpython-312.pyc
+30403	work/SHOPIBOT/gates/__pycache__/whop_charge.cpython-313.pyc
+14911	work/SHOPIBOT/gates/authnet_charge.py
+10715	work/SHOPIBOT/gates/bluepay_charge.py
+109305	work/SHOPIBOT/gates/checkout_engine.py
+23397	work/SHOPIBOT/gates/jio_recharge_gate.py
+10596	work/SHOPIBOT/gates/response_classifier.py
+219	work/SHOPIBOT/gates/shopify_auto.py
+14637	work/SHOPIBOT/gates/stripe_auth1.py
+13950	work/SHOPIBOT/gates/stripe_auth2.py
+12002	work/SHOPIBOT/gates/stripe_auth3.py
+10125	work/SHOPIBOT/gates/url_analysis.py
+12314	work/SHOPIBOT/gates/vbv_check.py
+31122	work/SHOPIBOT/gates/whop_charge.py
+18207	work/SHOPIBOT/helpers.py
+18008	work/SHOPIBOT/jio_recharge.py
+0	work/SHOPIBOT/kd_approved.txt
+2286	work/SHOPIBOT/keys.json
+65	work/SHOPIBOT/maintenance_data.json
+104	work/SHOPIBOT/photo_cache.json
+294	work/SHOPIBOT/premium_data.json
+115	work/SHOPIBOT/requirements.txt
+4826898	work/SHOPIBOT/shopify_debug.log
+85730	work/SHOPIBOT/site_variants.json
+44170	work/SHOPIBOT/sites.txt
+484	work/SHOPIBOT/user_proxies.json
+56481	work/SHOPIBOT/webshare.py
+0	work/SHOPIBOT/webshare_debug.log
